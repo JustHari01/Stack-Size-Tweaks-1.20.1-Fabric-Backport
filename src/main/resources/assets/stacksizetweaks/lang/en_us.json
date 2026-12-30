@@ -1,0 +1,75 @@
+{
+  "config.stacksizetweaks.title": "Stack Size Tweaks",
+
+  "config.stacksizetweaks.category.general": "Stack Size Tweaks",
+
+  "config.stacksizetweaks.label.info": "Change the default stack size of items.\n\nUse 0 for max stack size (1,000,000,000).\n\nChanges to stack sizes require a restart to take effect.",
+
+  "config.stacksizetweaks.group.item_groups": "Item Groups",
+  "config.stacksizetweaks.group.item_groups.description": "Max stack sizes for different item groups",
+
+  "config.stacksizetweaks.item_stack_limit": "Item Stack Limit",
+  "config.stacksizetweaks.item_stack_limit.description": "Maximum stack size for regular items.",
+
+  "config.stacksizetweaks.block_stack_limit": "Block Stack Limit",
+  "config.stacksizetweaks.block_stack_limit.description": "Maximum stack size for blocks.",
+
+  "config.stacksizetweaks.food_stack_limit": "Food Stack Limit",
+  "config.stacksizetweaks.food_stack_limit.description": "Maximum stack size for food items.",
+
+  "config.stacksizetweaks.low_stack_limit": "Low Stack Limit",
+  "config.stacksizetweaks.low_stack_limit.description": "Maximum stack size for items that normally stack up to 16.",
+
+  "config.stacksizetweaks.stew_stack_limit": "Stew Stack Limit",
+  "config.stacksizetweaks.stew_stack_limit.description": "Maximum stack size for stews and soups (foods that use a bowl).",
+
+  "config.stacksizetweaks.potion_stack_limit": "Potion Stack Limit",
+  "config.stacksizetweaks.potion_stack_limit.description": "Maximum stack size for regular, splash, and lingering potions.",
+
+  "config.stacksizetweaks.bucket_stack_limit": "Bucket Stack Limit",
+  "config.stacksizetweaks.bucket_stack_limit.description": "Maximum stack size for bucket items.",
+
+  "config.stacksizetweaks.playable_stack_limit": "Disc and Goat Horn Stack Limits",
+  "config.stacksizetweaks.playable_stack_limit.description": "Maximum stack sizes for music discs and goat horns.",
+
+  "config.stacksizetweaks.vehicle_stack_limit": "Boat and Minecart Stack Limits",
+  "config.stacksizetweaks.vehicle_stack_limit.description": "Maximum stack sizes for all boat and minecart items.",
+
+  "config.stacksizetweaks.bed_stack_limit": "Bed Stack Limits",
+  "config.stacksizetweaks.bed_stack_limit.description": "Maximum stack size for beds.",
+
+  "config.stacksizetweaks.banner_pattern_stack_limit": "Banner Pattern Stack Limits",
+  "config.stacksizetweaks.banner_pattern_stack_limit.description": "Maximum stack size for banner patterns.",
+
+
+  "config.stacksizetweaks.enchanted_book_stack_limit": "Enchanted Book Stack Limit",
+  "config.stacksizetweaks.enchanted_book_stack_limit.description": "Maximum stack size for enchanted books.",
+
+
+  "config.stacksizetweaks.non_stackable_stack_limit": "Unstackable Stack Limit",
+  "config.stacksizetweaks.non_stackable_stack_limit.description": "Maximum stack size for all items that don't stack normally and don't have durability. Will likely cause issues for some items.",
+
+  "config.stacksizetweaks.overrides": "Overrides",
+  "config.stacksizetweaks.overrides.description": "Change stack sizes for specific items.\nFormat: minecraft:example_item=64",
+
+  "config.stacksizetweaks.logic": "Logic",
+
+  "config.stacksizetweaks.vanilla_comparator_amounts": "Vanilla Comparator Amounts",
+  "config.stacksizetweaks.vanilla_comparator_amounts.description": "Use the vanilla stack size of items for comparator comparing.",
+
+  "config.stacksizetweaks.font_formatting": "Font and Formatting",
+
+  "config.stacksizetweaks.amount_tooltip": "Display Item Amount Tooltip",
+  "config.stacksizetweaks.amount_tooltip.description": "Display a tooltip that shows the precise amount of items for large stack sizes.",
+
+
+  "config.stacksizetweaks.font_option": "Item Amount Font",
+  "config.stacksizetweaks.font_option.description": "Font used to render item amounts inside the inventory.",
+
+  "config.stacksizetweaks.font_option.vanilla": "Vanilla Font",
+  "config.stacksizetweaks.font_option.small": "Small Font",
+  "config.stacksizetweaks.font_option.tiny": "Tiny Font",
+
+  "config.stacksizetweaks.shorten_item_amounts": "Aggressive Formatting",
+  "config.stacksizetweaks.shorten_item_amounts.description": "Make item counts show up as short as possible i.e. 300M -> 0.3B, 123K -> 0.1M."
+}

@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "me.timbas.stacksizetweaks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+  ],
+  "mixins": [
+    "ContainerMixin",
+    "ItemLimitMixin",
+    "ItemStackMixin", "CountLoadMixin", "StackPacketMixin",
+    "fixes.AbstractContainerMenuMixin",
+    "fixes.AnvilMenuMixin",
+    "fixes.BucketableMixin",
+    "fixes.ContainersMixin",
+    "fixes.FurnaceFuelSlotMixin",
+    "fixes.ItemEntityMixin",
+    "fixes.SolidBucketItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
+
