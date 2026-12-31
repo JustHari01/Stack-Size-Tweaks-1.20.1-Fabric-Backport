@@ -16,4 +16,3 @@ Minecraft 1.20.1 predates item data components. This port computes limits from i
 
 Use JDK 21, Python 3 and Gradle 8.14.3. Run `python dependencies.py` followed by `gradle build`. The script verifies the pinned YACL and Mod Menu downloads. Java bytecode targets 17. The output is in build/libs.
 
-AI tools assisted with the backport, testing and documentation.
